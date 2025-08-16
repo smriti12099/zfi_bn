@@ -1,0 +1,4 @@
+@EndUserText.label: 'Sb Of ZCUS_DUE_REPO'
+define service ZSB_CUS_DUE_REPO {
+  expose ZCDS_CUS_DUE_REPO;
+}

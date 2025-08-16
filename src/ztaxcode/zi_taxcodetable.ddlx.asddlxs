@@ -1,0 +1,66 @@
+@Metadata.layer: #CUSTOMER
+@UI: {
+  headerInfo: {
+    typeName: 'TaxCodeTable',
+    typeNamePlural: 'TaxCodeTables',
+    title: {
+      type: #STANDARD,
+      label: 'Tax Code Table',
+      value: 'Taxcode'
+    }
+  }
+}
+annotate view ZI_TaxCodeTable with
+{
+  @UI.identification: [ {
+    position: 1
+  } ]
+  @UI.lineItem: [ {
+    position: 1
+  },
+  {
+    type: #FOR_ACTION,
+    dataAction: 'CopyTaxCodeTable',
+    label: 'Copy Selected Entry',
+    invocationGrouping: #CHANGE_SET
+  } ]
+  @UI.facet: [ {
+    id: 'ZI_TaxCodeTable',
+    purpose: #STANDARD,
+    type: #IDENTIFICATION_REFERENCE,
+    label: 'Tax Code Table',
+    position: 1
+  } ]
+  @Consumption.valueHelpDefinition: [{ entity: { name: 'I_TaxCodeStdVH', element: 'TaxCode' } }]
+  Taxcode;
+
+  @UI.identification: [ {
+    position: 2 ,
+    label: 'Description'
+  } ]
+  @UI.lineItem: [ {
+    position: 2 ,
+    label: 'Description'
+  } ]
+  Description;
+
+  @UI.identification: [ {
+    position: 3 ,
+    label: 'Rate'
+  } ]
+  @UI.lineItem: [ {
+    position: 3 ,
+    label: 'Rate'
+  } ]
+  Rate;
+
+  @UI.identification: [ {
+    position: 4 ,
+    label: 'Transactiontypedetermination'
+  } ]
+  @UI.lineItem: [ {
+    position: 4 ,
+    label: 'Transactiontypedetermination'
+  } ]
+  Transactiontypedetermination;
+}

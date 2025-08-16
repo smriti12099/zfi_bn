@@ -1,0 +1,35 @@
+{
+  "formatVersion": "2",
+  "header": {
+    "description": "zuser_setup",
+    "originalLanguage": "en",
+    "abapLanguageVersion": "cloudDevelopment"
+  },
+  "generalInformation": {
+    "appType": "ui5",
+    "catalogId": "SAP_TC_UI5_REPO_UIAD",
+    "targetMappingTitle": "zuser_setup"
+  },
+  "ui5AppDetails": {
+    "appId": "zusersetup"
+  },
+  "navigation": {
+    "targetMappingId": "UI5R_097969A5FD3E753F5E91921AA21E526B63506560_TM",
+    "semanticObject": "zuser_setup",
+    "action": "DISPLAY",
+    "desktop": true,
+    "tablet": true,
+    "phone": true
+  },
+  "tiles": [
+    {
+      "id": "UI5R_097969A5FD3E753F5E91921AA21E526B63506560_AL",
+      "tileType": "static",
+      "isDefault": true,
+      "standard": {
+        "title": "zuser_setup",
+        "subtitle": "User Setup"
+      }
+    }
+  ]
+}

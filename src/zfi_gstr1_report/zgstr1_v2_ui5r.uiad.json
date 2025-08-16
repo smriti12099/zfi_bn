@@ -1,0 +1,35 @@
+{
+  "formatVersion": "2",
+  "header": {
+    "description": "GSTR1 Report",
+    "originalLanguage": "en",
+    "abapLanguageVersion": "cloudDevelopment"
+  },
+  "generalInformation": {
+    "appType": "ui5",
+    "catalogId": "SAP_TC_UI5_REPO_UIAD",
+    "targetMappingTitle": "GSTR1 Report"
+  },
+  "ui5AppDetails": {
+    "appId": "zgstr1reportv2"
+  },
+  "navigation": {
+    "targetMappingId": "UI5R_2CED20EDD0E3D69A79A274B05332DBE3590FBC39_TM",
+    "semanticObject": "zgstr1_v2_so",
+    "action": "display",
+    "desktop": true,
+    "tablet": true,
+    "phone": true
+  },
+  "tiles": [
+    {
+      "id": "UI5R_2CED20EDD0E3D69A79A274B05332DBE3590FBC39_AL",
+      "tileType": "static",
+      "isDefault": true,
+      "standard": {
+        "title": "GSTR1 Report",
+        "subtitle": "zgstr1_rep"
+      }
+    }
+  ]
+}

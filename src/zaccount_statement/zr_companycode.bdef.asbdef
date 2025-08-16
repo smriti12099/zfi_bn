@@ -1,0 +1,45 @@
+managed implementation in class ZBP_R_COMPANYCODE unique;
+strict ( 2 );
+define behavior for ZR_COMPANYCODE alias ZrCompanycode
+persistent table ZCOMPANYCODE
+etag master LastChangedAt
+lock master
+authorization master( global )
+
+{
+
+  field ( readonly )
+   CreatedBy,
+   CreatedAt,
+   LastChangedBy,
+   LastChangedAt,
+   LocalLastChangedAt;
+
+  field ( readonly : update )
+   CompanyCode;
+
+
+  create;
+  update;
+  delete;
+
+  mapping for ZCOMPANYCODE
+  {
+    CompanyCode = company_code;
+    CompanyName = company_name;
+    Address = address;
+    Cin = cin;
+    Pan = pan;
+    Fssai = fssai;
+    RegNo = reg_no;
+    GstNo = gst_no;
+    Remark1 = remark1;
+    Remark2 = remark2;
+    Remark3 = remark3;
+    CreatedBy = created_by;
+    CreatedAt = created_at;
+    LastChangedBy = last_changed_by;
+    LastChangedAt = last_changed_at;
+    LocalLastChangedAt = local_last_changed_at;
+  }
+}

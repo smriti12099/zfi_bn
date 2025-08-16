@@ -1,0 +1,35 @@
+{
+  "formatVersion": "2",
+  "header": {
+    "description": "Manage Company Codes",
+    "originalLanguage": "en",
+    "abapLanguageVersion": "cloudDevelopment"
+  },
+  "generalInformation": {
+    "appType": "ui5",
+    "catalogId": "SAP_TC_UI5_REPO_UIAD",
+    "targetMappingTitle": "Manage Company Codes"
+  },
+  "ui5AppDetails": {
+    "appId": "zcompanycode"
+  },
+  "navigation": {
+    "targetMappingId": "UI5R_F2045A308BC4D4A37CE53BC2E0C4D380FAE117A9_TM",
+    "semanticObject": "ZCompanyCode",
+    "action": "Maintain",
+    "desktop": true,
+    "tablet": true,
+    "phone": true
+  },
+  "tiles": [
+    {
+      "id": "UI5R_F2045A308BC4D4A37CE53BC2E0C4D380FAE117A9_AL",
+      "tileType": "static",
+      "isDefault": true,
+      "standard": {
+        "title": "Manage Company Codes",
+        "subtitle": "ZCompany"
+      }
+    }
+  ]
+}

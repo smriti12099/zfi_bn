@@ -1,0 +1,102 @@
+@Metadata.layer: #CUSTOMER
+@UI: {
+  headerInfo: {
+    typeName: 'TmgForCopa',
+    typeNamePlural: 'TmgForCopas',
+    title: {
+      type: #STANDARD,
+      label: 'TMG FOR COPA',
+      value: 'Glaccount'
+    }
+  }
+}
+annotate view ZI_TmgForCopa with
+{
+  @UI.identification: [ {
+    position: 51
+  } ]
+  @UI.lineItem: [ {
+    position: 51
+  },
+  {
+    type: #FOR_ACTION,
+    dataAction: 'CopyTmgForCopa',
+    label: 'Copy Selected Entry',
+    invocationGrouping: #CHANGE_SET
+  } ]
+  @UI.facet: [ {
+    id: 'ZI_TmgForCopa',
+    purpose: #STANDARD,
+    type: #IDENTIFICATION_REFERENCE,
+    label: 'TMG FOR COPA',
+    position: 51
+  } ]
+  @Consumption.valueHelpDefinition: [{ entity: { name: 'I_GLAccountText', element: 'Glaccount' } }]
+    Glaccount;
+
+  @UI.identification: [ {
+    position:10,
+    label: 'Header'
+  } ]
+  @UI.lineItem: [ {
+    position: 10,
+    label: 'Header'
+  } ]
+  @EndUserText.label: 'Header'
+  Header;
+
+  @UI.identification: [ {
+    position: 20 ,
+    label: 'Group'
+  } ]
+  @UI.lineItem: [ {
+    position: 20,
+    label: 'Group'
+  } ]
+  @EndUserText.label: 'Group'
+  GroupCopa;
+
+  @UI.identification: [ {
+    position: 30 ,
+    label: 'Level'
+  } ]
+  @UI.lineItem: [ {
+    position: 30 ,
+    label: 'Level'
+  } ]
+  @EndUserText.label: 'Level'
+  LevelCopa;
+
+  @UI.identification: [ {
+    position: 40,
+    label: 'SubGroup'
+  } ]
+  @UI.lineItem: [ {
+    position: 40 ,
+    label: 'SubGroup'
+  } ]
+  @EndUserText.label: 'SubGroup'
+  SubGroupCopa;
+
+  @UI.identification: [ {
+    position: 50 ,
+    label: 'GL Type'
+  } ]
+  @UI.lineItem: [ {
+    position: 50 ,
+    label: 'GL Type'
+  } ]
+  @EndUserText.label: 'GL Type'
+  GlTypeCopa;
+
+  @UI.identification: [ {
+    position: 60,
+    label: 'GL Description'
+  } ]
+  @UI.lineItem: [ {
+    position: 60 ,
+    label: 'GL Description'
+  } ]
+  @EndUserText.label: 'GL Description'
+  GlDescCopa;
+}

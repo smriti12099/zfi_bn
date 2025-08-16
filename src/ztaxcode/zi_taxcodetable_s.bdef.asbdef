@@ -1,0 +1,85 @@
+managed implementation in class ZBP_I_TAXCODETABLE_S unique;
+strict;
+with draft;
+define behavior for ZI_TaxCodeTable_S alias TaxCodeTableAll
+draft table ztaxcode_d_s
+with unmanaged save
+lock master total etag LastChangedAtMax
+authorization master ( global )
+
+{
+  field ( readonly )
+  SingletonID;
+
+  field ( notrigger )
+  SingletonID,
+  LastChangedAtMax;
+
+
+  update;
+  internal create;
+  internal delete;
+
+  draft action ( features : instance ) Edit;
+  draft action Activate optimized;
+  draft action Discard;
+  draft action Resume;
+  draft determine action Prepare;
+
+  association _TaxCodeTable { create ( features : instance ); with draft; }
+}
+
+define behavior for ZI_TaxCodeTable alias TaxCodeTable ##UNMAPPED_FIELD
+persistent table ztaxcode
+draft table ztaxcode_d
+etag master LastChangedAt
+lock dependent by _TaxCodeTableAll
+authorization dependent by _TaxCodeTableAll
+
+{
+  field ( mandatory : create )
+  Taxcode;
+
+  field ( readonly )
+  SingletonID,
+  CreatedBy,
+  CreatedAt,
+  LastChangedBy,
+  LastChangedAt,
+  LocalLastChangedAt,
+  Description;
+
+  field ( readonly : update )
+  Taxcode;
+
+  field ( notrigger )
+  SingletonID,
+  CreatedBy,
+  CreatedAt,
+  LastChangedBy,
+  LastChangedAt,
+  LocalLastChangedAt;
+
+
+  update ( features : global );
+  delete ( features : global );
+
+  factory action ( features : instance ) CopyTaxCodeTable parameter ZD_CopyTaxCodeTableP [1];
+
+  determination fill_description on save { field Taxcode; }
+
+  mapping for ztaxcode
+    {
+      Taxcode                      = TAXCODE;
+      Description                  = DESCRIPTION;
+      Rate                         = RATE;
+      Transactiontypedetermination = TRANSACTIONTYPEDETERMINATION;
+      CreatedBy                    = CREATED_BY;
+      CreatedAt                    = CREATED_AT;
+      LastChangedBy                = LAST_CHANGED_BY;
+      LastChangedAt                = LAST_CHANGED_AT;
+      LocalLastChangedAt           = LOCAL_LAST_CHANGED_AT;
+    }
+
+  association _TaxCodeTableAll { with draft; }
+}

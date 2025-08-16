@@ -1,0 +1,5 @@
+@EndUserText.label: 'Service Binding for ZCL_SRV_DEF'
+define service ZCL_SRV_DEF {
+  expose ZDATA_AP_INVOICE;
+  expose ZCL_VENDOR_CRD;
+}

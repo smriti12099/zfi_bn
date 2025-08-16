@@ -1,0 +1,9 @@
+CLASS zbp_r_usersetup DEFINITION PUBLIC ABSTRACT FINAL FOR BEHAVIOR OF zr_usersetup.
+protected section.
+private section.
+ENDCLASS.
+
+
+
+CLASS ZBP_R_USERSETUP IMPLEMENTATION.
+ENDCLASS.

@@ -1,0 +1,4 @@
+@EndUserText.label: 'Service Definition for COPA Report'
+define service ZSD_COPA_REPORT {
+  expose ZCDS_COPA;
+}

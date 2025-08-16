@@ -1,0 +1,85 @@
+managed implementation in class ZBP_I_TMGFORCOPA_S unique;
+strict;
+with draft;
+define behavior for ZI_TmgForCopa_S alias TmgForCopaAll
+draft table zdt_tmg_d_s
+with unmanaged save
+lock master total etag LastChangedAtMax
+authorization master ( global )
+
+{
+  field ( readonly )
+  SingletonID;
+
+  field ( notrigger )
+  SingletonID,
+  LastChangedAtMax;
+
+
+  update;
+  internal create;
+  internal delete;
+
+  draft action ( features : instance ) Edit;
+  draft action Activate optimized;
+  draft action Discard;
+  draft action Resume;
+  draft determine action Prepare;
+
+  association _TmgForCopa { create ( features : instance ); with draft; }
+}
+
+define behavior for ZI_TmgForCopa alias TmgForCopa ##UNMAPPED_FIELD
+persistent table zdt_tmg
+draft table zdt_tmg_d
+lock dependent by _TmgForCopaAll
+authorization dependent by _TmgForCopaAll
+
+{
+  field ( mandatory : create )
+  Glaccount;
+
+  field ( readonly )
+  SingletonID;
+
+  field ( readonly : update )
+  Glaccount;
+
+  field ( notrigger )
+  SingletonID;
+
+  field ( mandatory : create )
+  Header;
+
+  field ( readonly : update )
+  Header;
+
+  field ( mandatory : create )
+  LevelCopa;
+
+  field ( readonly : update )
+  LevelCopa;
+
+
+  update ( features : global );
+  delete ( features : global );
+
+  factory action ( features : instance ) CopyTmgForCopa parameter ZD_CopyTmgForCopaP [1];
+
+//    determination fill_descrip on save { field Glaccount; }
+    determination fill_descrip on modify { field Glaccount; }
+
+
+  mapping for zdt_tmg
+    {
+      Glaccount    = GLACCOUNT;
+      Header       = HEADER;
+      GroupCopa    = GROUP_COPA;
+      LevelCopa    = LEVEL_COPA;
+      SubGroupCopa = SUB_GROUP_COPA;
+      GlTypeCopa   = GL_TYPE_COPA;
+      GlDescCopa   = GL_DESC_COPA;
+    }
+
+  association _TmgForCopaAll { with draft; }
+}

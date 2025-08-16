@@ -1,0 +1,5 @@
+@ObjectModel.leadingEntity.name: 'ZI_TaxCodeTable_S'
+define service ZUI_TAXCODETABLE {
+  expose ZI_TAXCODETABLE_S as TaxCodeTableAll;
+  expose ZI_TAXCODETABLE as TaxCodeTable;
+}

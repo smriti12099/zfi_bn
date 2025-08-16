@@ -1,0 +1,35 @@
+{
+  "formatVersion": "2",
+  "header": {
+    "description": "ZAP_INV",
+    "originalLanguage": "en",
+    "abapLanguageVersion": "cloudDevelopment"
+  },
+  "generalInformation": {
+    "appType": "ui5",
+    "catalogId": "SAP_TC_UI5_REPO_UIAD",
+    "targetMappingTitle": "ZAP_INV"
+  },
+  "ui5AppDetails": {
+    "appId": "zvendorcredit"
+  },
+  "navigation": {
+    "targetMappingId": "UI5R_E0153556E3A06021C8628510FF61FA1B3284A417_TM",
+    "semanticObject": "zvendor_crd_so",
+    "action": "DISPLAY",
+    "desktop": true,
+    "tablet": true,
+    "phone": true
+  },
+  "tiles": [
+    {
+      "id": "UI5R_E0153556E3A06021C8628510FF61FA1B3284A417_AL",
+      "tileType": "static",
+      "isDefault": true,
+      "standard": {
+        "title": "ZAP_INV",
+        "subtitle": "AP INVOICE"
+      }
+    }
+  ]
+}

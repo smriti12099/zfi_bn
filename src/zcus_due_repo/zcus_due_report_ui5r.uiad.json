@@ -1,0 +1,35 @@
+{
+  "formatVersion": "2",
+  "header": {
+    "description": "Customer Due Report",
+    "originalLanguage": "en",
+    "abapLanguageVersion": "cloudDevelopment"
+  },
+  "generalInformation": {
+    "appType": "ui5",
+    "catalogId": "SAP_TC_UI5_REPO_UIAD",
+    "targetMappingTitle": "Customer Due Report"
+  },
+  "ui5AppDetails": {
+    "appId": "zcusduerepo"
+  },
+  "navigation": {
+    "targetMappingId": "UI5R_01B7251C83A9B44C4FBFAD283CE0DCB1F54669DF_TM",
+    "semanticObject": "zfi_cus_due",
+    "action": "Display",
+    "desktop": true,
+    "tablet": true,
+    "phone": true
+  },
+  "tiles": [
+    {
+      "id": "UI5R_01B7251C83A9B44C4FBFAD283CE0DCB1F54669DF_AL",
+      "tileType": "static",
+      "isDefault": true,
+      "standard": {
+        "title": "Customer Due Report",
+        "subtitle": "zcust_due_report"
+      }
+    }
+  ]
+}

@@ -1,0 +1,4 @@
+@EndUserText.label: 'Service Binding for Company Code'
+define service ZUI_COMPANYCODE_O2 {
+  expose ZC_COMPANYCODE as CompanyCode;
+}

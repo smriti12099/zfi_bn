@@ -1,0 +1,4 @@
+@EndUserText.label: 'GSTR2 Report Service Definition'
+define service Zsrv_gstr2_rep {
+  expose ZFI_GSTR2_CE;
+}
